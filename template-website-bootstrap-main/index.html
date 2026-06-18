@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistência Técnica e Venda de Celulares</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- AOS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/aos@next/dist/aos.css"
+    >
+
+    <style>
+        .carousel-item img{
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .card img{
+            height: 220px;
+            object-fit: cover;
+        }
+
+        footer{
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                Portfólio
+            </a>
+
+            <!-- Botão Mobile -->
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div
+                class="collapse navbar-collapse"
+                id="navbarSupportedContent"
+            >
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            Início
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">
+                            Sobre
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projetos">
+                            Serviços
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">
+                            Contato
+                        </a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex">
+                    <input
+                        class="form-control me-2"
+                        type="search"
+                        placeholder="Pesquisar"
+                    >
+
+                    <button class="btn btn-light" type="submit">
+                        Buscar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- CARROSSEL -->
+<div
+    id="carouselExampleAutoplaying"
+    class="carousel slide"
+    data-bs-ride="carousel"
+>
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT48vr91lfgOfEamDsKzrR25Yh9kSxkwym5WkniZm1yTg&s=10"
+                class="d-block w-100"
+                alt="Bancada de manutenção"
+            >
+        </div>
+
+        <div class="carousel-item">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThq9GFkMlZiRU_zy7jZIlCdQq6bQjvtBo_Ka8sFP7Qkw&s=10"
+                class="d-block w-100"
+                alt="iphones desponiveis para venda"
+            >
+        </div>
+
+        <div class="carousel-item">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSFlLYD2RkZu3ehGhd9j0kS8uR0wbYiuiCmn_C63_1hg&s=10"
+                class="d-block w-100"
+                alt="Interior da loja"
+            >
+        </div>
+
+    </div>
+
+    <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="prev"
+    >
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="next"
+    >
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+<!-- SOBRE -->
+<section id="sobre" class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-5" data-aos="fade-right">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3HAOfhqKPH-OgNj6hGrgFaD10M-7AapaT20N2alyRzA&s=10"
+                    class="img-fluid rounded-3"
+                    alt="venda de perifericos"
+                >
+
+            </div>
+
+            <div class="col-md-7" data-aos="fade-left">
+
+                <h2 class="display-5 fw-bold">
+                    Sobre Nós
+                </h2>
+
+                <p class="lead">
+                    Somos especialistas em manutenção de smartphones,
+                    troca de telas, baterias e venda de aparelhos
+                    novos e seminovos.
+                </p>
+
+                <p>
+                    Trabalhamos com peças de qualidade,
+                    garantia nos serviços e atendimento rápido
+                    para oferecer a melhor experiência aos clientes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVIÇOS -->
+<section id="projetos">
+
+    <div class="container py-5">
+
+        <h1
+            class="text-center mb-5"
+            data-aos="fade-up"
+        >
+            Nossos Serviços
+        </h1>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card h-100" data-aos="fade-up">
+
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcis7DOyczrRx_gJY-9ve3wwXyyejmf59Y13c3Lm6MTQ&s=10"
+                        class="card-img-top"
+                        alt="Troca de tela"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Troca de Tela
+                        </h5>
+
+                        <p class="card-text">
+                            Substituição de telas quebradas
+                            com garantia.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div
+                    class="card h-100"
+                    data-aos="fade-up"
+                    data-aos-delay="200"
+                >
+
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJziR-6R5i22oql8U2-u6lfk7W8PCSJZgMp7hU8NO9eg&s=10"
+                        class="card-img-top"
+                        alt="Troca de bateria"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Troca de Bateria
+                        </h5>
+
+                        <p class="card-text">
+                            Instalação de baterias novas
+                            para maior autonomia.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div
+                    class="card h-100"
+                    data-aos="fade-up"
+                    data-aos-delay="400"
+                >
+
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTayH__gvO09q6FuAfAMcZB84K2gzgqLknb5zq5NW4oTA&s=10"
+                        class="card-img-top"
+                        alt="Venda de celulares"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Venda de Celulares
+                        </h5>
+
+                        <p class="card-text">
+                            Smartphones novos e seminovos
+                            com garantia.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+
+    <div class="container py-5">
+
+        <h1
+            class="text-center mb-4"
+            data-aos="fade-up"
+        >
+            Entre em Contato
+        </h1>
+
+        <form data-aos="zoom-in">
+
+            <div class="mb-3">
+                <label for="nome" class="form-label">
+                    Nome
+                </label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                >
+            </div>
+
+            <div class="mb-3">
+                <label for="email" class="form-label">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="Digite seu email"
+                >
+            </div>
+
+            <div class="mb-3">
+
+                <label
+                    for="mensagem"
+                    class="form-label"
+                >
+                    Mensagem
+                </label>
+
+                <textarea
+                    class="form-control"
+                    id="mensagem"
+                    rows="4"
+                    placeholder="Digite sua mensagem"
+                ></textarea>
+
+            </div>
+
+            <button
+                type="submit"
+                class="btn btn-primary"
+            >
+                Enviar
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FAQ -->
+<section class="container py-5">
+
+    <h1
+        class="text-center mb-4"
+        data-aos="fade-up"
+    >
+        Perguntas Frequentes
+    </h1>
+
+    <div class="accordion" id="faq">
+
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq1"
+                >
+                    Quanto tempo demora o conserto?
+                </button>
+
+            </h2>
+
+            <div
+                id="faq1"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faq"
+            >
+
+                <div class="accordion-body">
+                    A maioria dos reparos é concluída
+                    no mesmo dia.
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq2"
+                >
+                    Os serviços possuem garantia?
+                </button>
+
+            </h2>
+
+            <div
+                id="faq2"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faq"
+            >
+
+                <div class="accordion-body">
+                    Sim. Todos os serviços possuem garantia.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RODAPÉ -->
+<footer class="bg-dark text-light">
+
+    <div class="text-center p-3">
+        © 2026 Assistência Técnica e Venda de Celulares
+    </div>
+
+</footer>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+<script>
+    AOS.init({
+        duration: 1000,
+        once: true,
+    });
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
